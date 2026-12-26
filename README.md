@@ -1,45 +1,40 @@
-# ONEOFF — Archive
+# ONEOFF
 
 **Every piece is one of one.**
 
-A dark, museum-grade web archive for **ONEOFF** — opened **DAY 001 · 2026.12.26 · Seoul**.
+A quiet, timeless web archive for **ONEOFF** — matte obsidian void, titanium-gradient typography, and razor-sharp hairline geometry. No images, no dates, no counters, no fixed slots. Only finished objects enter the archive.
 
-It records **NO.01 — NO.10**: concept renders, reference specs, honest provenance notes and the running day log.
-All archive pieces are **not for sale**.
+**Live:** https://oneoff-archive.github.io/
 
-## Live
+## Page
 
-https://oneoff-archive.github.io/
+- **Hero** — `ONEOFF` · *“Every piece is one of one.”* · quiet vertical hairline scroll cue
+- **00 / STATEMENT** — `말하지 않습니다. 만듭니다.` · *Silence. Then object.*
+- **01 / TIER SYSTEM** — 5-row ledger, rendered from `data/archive.json`:
 
-## House System — 5 Tiers
+| Tier | House | Scope | Definition | Status |
+| --- | --- | --- | --- | --- |
+| TIER 0 | **ZERO** | 원점 | 제작자가 직접 만들거나 건넨 유일한 개체. | `NOT OPEN` |
+| TIER I | **ARCHIVE** | 영구 소장 | 번호가 부여된 기준 원형. 판매하지 않음. | `NOT FOR SALE` |
+| TIER II | **BESPOKE** | 단일 주문 | 한 사람을 위해 설계하고 제작. | `CLOSED` |
+| TIER III | **NUMBERED** | 고유 번호 | 정해진 수량만 제작. 재발매 없음. | `FUTURE` |
+| TIER IV | **EDITION** | 정규 발행 | 소수에게 허락된 에디션. | `FUTURE` |
 
-ONEOFF runs a 5-tier house system, recorded on the archive page as **01 / TIER SYSTEM**:
-
-| Tier | House | Scope | Status |
-| --- | --- | --- | --- |
-| TIER 0 | **ZERO** | 창립자 직접 수여 · 1 / 1 습작 — practice, experiments and failures logged as `ZERO-001`, `ZERO-002`…; owned only by those who bought from or were gifted by the Founder (창립자) | `FOUNDER ONLY · NOT OPEN` |
-| TIER I | **ARCHIVE** | 비매품 · 1 / 1 원형 — `NO.01 — NO.10`, never for sale | `ACTIVE · NOT FOR SALE` |
-| TIER II | **BESPOKE** | 1 / 1 주문 제작 — may collaborate with external artisans; invitation and review only | `CLOSED` |
-| TIER III | **NUMBERED** | 극소량 한정 · 10–50점 — numbered, never reissued | `FUTURE` |
-| TIER IV | **EDITION** | 입문 번호표 · 100–300점 — no discounts, no standing stock | `FUTURE` |
-
-**0 · ZERO** is the start of the house: every practice piece and failed attempt before a work is promoted to ARCHIVE is logged there, not hidden. Unlike the upper tiers that may later draw on other artisans, a ZERO piece can be owned only by someone who bought it directly from the Founder (창립자) or received it as a gift.
+- **02 / ARCHIVE** — `완성된 실물만 기록됩니다.` · *Only finished objects enter the archive.*
+- **Footer** — `ONEOFF` · `EVERY PIECE IS ONE OF ONE.`
 
 ## Structure
 
 ```
-index.html            page shell (semantic, bilingual EN/KR editorial copy)
-assets/css/style.css  obsidian gallery styling
-assets/js/app.js      data-driven rendering, viewer toggle, modal, KST day counter
-data/archive.json     all archive content (pieces, chronicle, provenance, origin)
-assets/               NO.01 front / caseback renders — PNG master, WebP + JPEG web
+index.html            semantic shell; default copy renders even before data loads
+assets/css/style.css  matte obsidian, titanium type, hairline ledger
+assets/js/app.js      renders copy and the tier ledger from data/archive.json
+data/archive.json     statement, tier system, archive, footer
+assets/favicon.svg    ONEOFF mark
 ```
 
 ## Notes
 
-- `DAY 001` is calculated live in **Asia/Seoul** from 2026-12-26 (minimum 001).
-- The house system (Tier 0 ZERO → Tier IV EDITION) lives in `data/archive.json` under `tierSystem`; section indices run 00 PROVENANCE → 01 TIER SYSTEM → 02 THE TEN → 03 CHRONICLE → 04 ORIGIN.
-- NO.01 ships with a Front / Caseback viewer, reference specs and a real cost benchmark.
-- NO.02 is an open study note. NO.03 — NO.10 remain sealed.
-
-© 2026 ONEOFF · Seoul · Every piece is one of one.
+- Timeless by design: nothing on the page depends on the current date, and there are no timers or counters.
+- The archive count is open and unbounded — no placeholder grid, no fixed slot total.
+- The tier system (TIER 0 **ZERO** → TIER IV **EDITION**) lives in `data/archive.json` under `tierSystem`.

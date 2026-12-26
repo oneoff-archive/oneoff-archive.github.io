@@ -1,200 +1,69 @@
 {
   "brand": {
     "name": "ONEOFF",
-    "tagline": "Every piece is one of one.",
-    "location": "SEOUL",
-    "established": "2026-12-26",
-    "establishedLabel": "EST. 2026.12.26",
-    "status": "NOT FOR SALE"
+    "tagline": "Every piece is one of one."
   },
-  "hero": {
-    "eyebrow": "SEOUL · EST. 2026.12.26 · NOT FOR SALE",
-    "figure": "FIG. 01 — NO.01 SKELETON TITANIUM · FRONT CONCEPT v0.1",
-    "cue": "EXPLORE NO.01"
-  },
-  "provenance": {
+  "statement": {
     "index": "00",
-    "title": "Provenance",
-    "meta": "MANIFESTO — 2026",
-    "thesis": {
-      "lead": "오래된 과거를 빌리지 않습니다.",
-      "line": "대신 오늘부터 쌓이는 실제 시간을 기록합니다.",
-      "highlight": "실제 시간"
-    },
-    "body": "NO.01부터 NO.10까지 열 점의 오브제는 모두 비매품 아카이브입니다. 공방도, 공장도 없는 상태에서 시작된 설계와 시행착오, 그리고 실물에 도달하기까지의 기록을 숨김없이 남깁니다.",
-    "metrics": [
-      { "type": "designed", "current": 1, "total": 10, "label": "DESIGNED" },
-      { "type": "day", "label": "SINCE OPENING" },
-      { "type": "text", "value": "NOT FOR SALE", "label": "ARCHIVE PIECES" }
-    ]
+    "label": "STATEMENT",
+    "line": "말하지 않습니다. 만듭니다.",
+    "sub": "Silence. Then object."
   },
   "tierSystem": {
     "index": "01",
-    "title": "Tier System",
-    "meta": "ONEOFF 5-TIER HOUSE SYSTEM",
-    "label": "ONEOFF 5-TIER HOUSE SYSTEM — TIER 0 / IV",
+    "label": "TIER SYSTEM",
     "columns": ["TIER", "HOUSE", "SCOPE", "DEFINITION", "STATUS"],
     "items": [
       {
-        "roman": "0",
+        "tier": "TIER 0",
         "name": "ZERO",
-        "ko": "창립자 직접 수여 · 1 / 1 습작",
-        "desc": "판매 및 ARCHIVE 승격 전의 모든 시행착오와 습작(ZERO-001, ZERO-002…). 훗날 다른 장인의 힘을 빌릴 수 있는 상위 라인과 달리, ZERO는 오직 창립자(Founder)에게 직접 구매하거나 선물받은 사람만 소유할 수 있습니다.",
-        "status": "FOUNDER ONLY · NOT OPEN",
-        "active": true
+        "scope": "원점",
+        "desc": "제작자가 직접 만들거나 건넨 유일한 개체.",
+        "status": "NOT OPEN",
+        "tone": "amber"
       },
       {
-        "roman": "I",
+        "tier": "TIER I",
         "name": "ARCHIVE",
-        "ko": "비매품 · 1 / 1 원형",
-        "desc": "브랜드의 기준점을 세우는 영구 소장 원형 (NO.01 — NO.10). 절대 판매하지 않으며 설계와 결정을 그대로 기록합니다.",
-        "status": "ACTIVE · NOT FOR SALE",
-        "active": true
+        "scope": "영구 소장",
+        "desc": "번호가 부여된 기준 원형. 판매하지 않음.",
+        "status": "NOT FOR SALE",
+        "tone": "amber"
       },
       {
-        "roman": "II",
+        "tier": "TIER II",
         "name": "BESPOKE",
-        "ko": "1 / 1 주문 제작",
-        "desc": "단 한 사람을 위해 처음부터 함께 설계하는 완전 맞춤 오브제. 필요 시 외부 장인과 협업할 수 있으며, 초대·심사제로만 열립니다.",
-        "status": "CLOSED"
+        "scope": "단일 주문",
+        "desc": "한 사람을 위해 설계하고 제작.",
+        "status": "CLOSED",
+        "tone": "quiet"
       },
       {
-        "roman": "III",
+        "tier": "TIER III",
         "name": "NUMBERED",
-        "ko": "극소량 한정 · 10–50점",
-        "desc": "고유 번호 각인 후 영구 재발매 금지. 브랜드의 핵심 생산 라인.",
-        "status": "FUTURE"
+        "scope": "고유 번호",
+        "desc": "정해진 수량만 제작. 재발매 없음.",
+        "status": "FUTURE",
+        "tone": "quiet"
       },
       {
-        "roman": "IV",
+        "tier": "TIER IV",
         "name": "EDITION",
-        "ko": "입문 번호표 · 100–300점",
-        "desc": "첫 ONEOFF를 경험하는 오브제 라인. 할인과 상시 판매는 하지 않습니다.",
-        "status": "FUTURE"
+        "scope": "정규 발행",
+        "desc": "소수에게 허락된 에디션.",
+        "status": "FUTURE",
+        "tone": "quiet"
       }
     ]
   },
-  "collection": {
+  "archive": {
     "index": "02",
-    "title": "The Ten",
-    "meta": "NO.01 — NO.10"
-  },
-  "pieces": [
-    {
-      "id": "NO.01",
-      "kind": "feature",
-      "status": "CONCEPT v0.1",
-      "statusNote": "비매품 · NOT FOR SALE",
-      "title": "Skeleton Titanium",
-      "subtitle": "백두산호랑이의 눈매와 스트링 아트 휠 구조에서 출발한 첫 시계 콘셉트",
-      "summarySpecs": ["40 mm", "Grade 5 Titanium", "Miyota 90S5"],
-      "images": {
-        "front": {
-          "src": "assets/no01-front.webp",
-          "small": "assets/no01-front-800.webp",
-          "fallback": "assets/no01-front.jpg",
-          "width": 1344,
-          "height": 756,
-          "label": "FRONT",
-          "caption": "FRONT — 8-FACET BEZEL · CROWN GUARD · OPEN-HEART SKELETON DIAL",
-          "alt": "NO.01 Skeleton Titanium concept render, front view — brushed octagonal bezel, crown guard and open-heart skeleton dial"
-        },
-        "back": {
-          "src": "assets/no01-back.webp",
-          "small": "assets/no01-back-800.webp",
-          "fallback": "assets/no01-back.jpg",
-          "width": 1152,
-          "height": 864,
-          "label": "CASEBACK",
-          "caption": "CASEBACK — CIRCULAR PROFILE · STANDARD LUGS · EXHIBITION BACK",
-          "alt": "NO.01 Skeleton Titanium concept render, caseback view — circular case, standard lugs and sapphire exhibition back"
-        }
-      },
-      "specs": [
-        { "label": "TARGET DIAMETER", "value": "40 mm", "note": "단일 케이스 프로파일 기준" },
-        { "label": "CASE", "value": "Grade 5 Titanium", "note": "316L 프로토타입 경로 병행" },
-        { "label": "CRYSTAL", "value": "AR Sapphire", "note": "전면 · 후면 전시형 백" },
-        { "label": "MOVEMENT — PRIMARY", "value": "Miyota 90S5", "note": "28,800 bph · 42h 파워리저브 · 3.9mm 슬림 오픈하트 · 메인 타깃", "wide": true },
-        { "label": "MOVEMENT — ALTERNATE", "value": "Seiko NH72", "note": "루테늄 스켈레톤 · 41h 파워리저브 · 대안 검토", "wide": true }
-      ],
-      "archiveNote": {
-        "label": "ARCHIVE NOTE — PROVENANCE TRANSPARENCY",
-        "text": "전면(8각 베젤·크라운 가드)과 후면(원형·일반 러그)은 현재 초기 콘셉트 렌더(v0.1) 단계로 윤곽이 다릅니다. 다음 단계 3D CAD 설계에서 단일 케이스 프로파일로 통일 예정입니다."
-      },
-      "benchmarks": {
-        "label": "REAL COST BENCHMARK",
-        "meta": "2026.12 VERIFIED",
-        "disclaimer": "2026년 12월 공개 자료 조사 기반의 참고 비용이며 견적이 아닙니다. (공구·배송·관부가세 등은 별도)",
-        "rows": [
-          { "level": "Lv.0", "name": "디지털 아카이브", "cost": "0원", "current": true },
-          { "level": "Lv.1", "name": "조립 프로토타입 (90S5 기준)", "cost": "약 43~67만 원 (공구·배송·관부가세 별도)" },
-          { "level": "Lv.2", "name": "독자 8각 CNC 원오프", "cost": "약 350~1,000만 원" },
-          { "level": "OEM", "name": "풀 OEM 300개 양산", "cost": "약 5,800~6,900만 원" },
-          { "level": "IN-HOUSE", "name": "인하우스 CNC 공방", "cost": "약 2.5억~5.5억 원" }
-        ]
-      }
-    },
-    {
-      "id": "NO.02",
-      "kind": "study",
-      "status": "IN STUDY",
-      "title": "Power Reserve",
-      "subtitle": "Miyota 9132 · 12시 파워리저브 게이지 · 자동차 계기판 감성",
-      "summarySpecs": ["Miyota 9132", "12H POWER RESERVE", "DASHBOARD MOTIF"],
-      "note": "NO.02는 남은 에너지를 자동차 계기판처럼 읽히게 만드는 연구입니다. Miyota 9132를 축으로 12시 방향 파워리저브 게이지의 눈금과 바늘, 다이얼의 여백을 검토하고 있습니다. 아직 렌더와 실물은 없으며, 설계 노트 단계에 머물러 있습니다.",
-      "specs": [
-        { "label": "MOVEMENT", "value": "Miyota 9132" },
-        { "label": "COMPLICATION", "value": "12시 파워리저브 게이지" },
-        { "label": "MOTIF", "value": "자동차 계기판" },
-        { "label": "STAGE", "value": "Concept study — no render yet" }
-      ],
-      "archiveNote": {
-        "label": "ARCHIVE NOTE — CURRENT STAGE",
-        "text": "설계 노트 단계입니다. 렌더와 실물이 확보되는 대로 NO.02 항목에 기록을 이어 붙입니다."
-      }
-    },
-    { "id": "NO.03", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.04", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.05", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.06", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.07", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.08", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.09", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" },
-    { "id": "NO.10", "kind": "sealed", "status": "SEALED", "note": "ARCHIVE RESERVED" }
-  ],
-  "chronicle": {
-    "index": "03",
-    "title": "Chronicle",
-    "meta": "DAY LOG",
-    "entries": [
-      {
-        "day": "DAY 001",
-        "date": "2026.12.26",
-        "title": "ARCHIVE OPENED",
-        "body": "ONEOFF를 자동차 콘셉트에서 남성 오브제·기계식 시계 하우스로 확장. NO.01 스켈레톤 티타늄 전면·후면 초기 콘셉트 렌더(v0.1) 확보. 판매하지 않고 NO.01~NO.10 아카이브와 실시간 기록으로 브랜드의 시간을 먼저 쌓기로 결정."
-      }
-    ],
-    "nextLabel": "NEXT",
-    "next": [
-      "3D CAD 케이스 윤곽 통일",
-      "상표권(14류) 조회",
-      "NO.01 실물 프로토타입"
-    ]
-  },
-  "origin": {
-    "index": "04",
-    "title": "Origin",
-    "meta": "SEOUL — 2026",
-    "quote": "백두산호랑이의 절제된 긴장감, 그리고 스트링 아트 휠의 기하학에서 시작된 디자인 언어.",
-    "motifs": [
-      { "index": "I", "title": "TIGER'S GAZE", "ko": "백두산호랑이의 눈매", "text": "길고 날카로운 실루엣, 절제된 긴장감." },
-      { "index": "II", "title": "STRING-ART WHEEL", "ko": "스트링 아트 휠", "text": "검정 베이스 위를 가로지르는 기하학적 스포크." },
-      { "index": "III", "title": "OCTAGONAL CASE", "ko": "8각 케이스", "text": "8각 베젤과 크라운 가드, 스켈레톤 다이얼." }
-    ]
+    "label": "ARCHIVE",
+    "caption": "완성된 실물만 기록됩니다.",
+    "sub": "Only finished objects enter the archive."
   },
   "footer": {
-    "left": "ONEOFF · EVERY PIECE IS ONE OF ONE.",
-    "center": "ALL ARCHIVE PIECES ARE NOT FOR SALE",
-    "right": "SEOUL · 2026"
+    "name": "ONEOFF",
+    "line": "EVERY PIECE IS ONE OF ONE."
   }
 }
